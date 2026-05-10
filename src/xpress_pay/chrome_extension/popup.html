@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 250px; padding: 15px; font-family: sans-serif; text-align: center; }
+    #drop-zone {
+      border: 2px dashed #ccc;
+      padding: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #f9f9f9;
+    }
+    #drop-zone.hover { border-color: #4285f4; background: #e8f0fe; }
+    .status { margin-top: 10px; font-size: 0.9em; color: #666; }
+  </style>
+</head>
+<body>
+  <h3>Auto-Remplissage</h3>
+  <div id="drop-zone">Glissez votre CSV ici</div>
+  <div id="status" class="status">En attente de fichier...</div>
+  <script src="popup.js"></script>
+</body>
+</html>

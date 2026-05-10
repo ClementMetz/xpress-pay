@@ -1,0 +1,10 @@
+id,val
+form_declaration:champ_sexe,H
+form_declaration:champ_prenom,Jean-Pierre
+form_declaration:champ_dept_naiss,12
+form_declaration:champ_nom_naiss,DUPONT
+form_declaration:champ_date_naissance,01/01/1998
+form_declaration:champ_no_secu,1 23 45 67 890 123 45
+form_declaration:champ_commune_naiss,Epernay
+form_declaration:date_embInputDate,01/08/2025
+form_declaration:champ_heure_cpl_embauche,08:01
